@@ -49,14 +49,19 @@ This support doesn't yet cover more complex types like `tuple` or `list`. These 
 <img alt="Deploy Args" src="https://user-images.githubusercontent.com/69711689/127486794-9345081d-32eb-45c7-953e-5231015c7b3e.png" />
 <p>  
 
-### Minor Changes :mag: and Bug Fixes :ant:
-- Fixes a bug where on initial install the user would be presented with the Unlock screen as if there was an existing vault. Users now get the Create Vault page as expected.
-- The connection toggle will only be enabled for integrated sites i.e., those included in the `manifest.json`. Any non-integrated sites (saved from prior versions) will be removed from the 'Connected Sites' list.
-- Fixes a bug where viewing account details would set it as the Active Account.
-- Payment is now displayed properly in the Deploy Data screen.
-
 ### Integration with CasperHolders.io :tada:
-CasperHolders is a block explorer for Casper developed by a community member - [@KillianH](https://github.com/KillianH). His site has now been approved for use with the Signer - congrats Killian, we're excited to see your project thrive!
+CasperHolders is a block explorer for Casper developed by a community member - [@KillianH](https://github.com/KillianH). His site has now been approved for use with the Signer - congrats Killian, we're excited to see your project thrive!  
+
+### Minor Changes :mag:
+- The connection toggle will only be enabled for integrated sites i.e., those included in the `manifest.json`. Any non-integrated sites (saved from prior versions) will be removed from the 'Connected Sites' list.
+- The signing screen has been updated - Gas Price has been removed, Body Hash added and labels made more user-friendly.
+
+### Bug Fixes :ant:
+| Description | GitHub Issue |
+| :------- | :------: |
+| On initial install the user would be presented with the Unlock screen as if there was an existing vault. Users now get the Create Vault page as expected. | [#104](https://github.com/casper-ecosystem/signer/issues/104) |
+| Active Account resets to the most recently added after locking. It now persists between sessions | [#120](https://github.com/casper-ecosystem/signer/issues/120) |
+| Viewing account details would set it as the Active Account. Viewing no longer changes account | [#119](https://github.com/casper-ecosystem/signer/issues/119) |  
 
 ### Known Issues :red_circle:
 
@@ -70,5 +75,4 @@ We are continuously looking to improve and community feedback in the form of **B
 | Some pages require mouse clicks where they used to be submittable by typing `Return` / `Enter` | [#116](https://github.com/casper-ecosystem/signer/issues/116) |
 | The same `ed25519` key can be uploaded twice. | [#79](https://github.com/casper-ecosystem/signer/issues/79) |
 | In some instances, multiple Signer windows will be open i.e. if you click Import twice. | [#76](https://github.com/casper-ecosystem/signer/issues/76) |
-| The Active Key will revert to the most recently added key after lock-unlock or disconnect-connect. | [#120](https://github.com/casper-ecosystem/signer/issues/120) |
 | The Signer errors when trying to sign deploys on cspr.live whilst the Keplr extension is installed and active. | [#132](https://github.com/casper-ecosystem/signer/issues/132) |
