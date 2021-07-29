@@ -1,0 +1,1 @@
+This page will be for resolutions and workarounds to common and known issues with the Signer.
