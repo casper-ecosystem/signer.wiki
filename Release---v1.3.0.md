@@ -11,6 +11,7 @@ There were three primary focuses for this release:
   - Account names will be restricted to A-Z, a-z, 0-9, and _ (incl. accented characters). Pre-existing names that don't abide by the constraints won't be changed. Constraints will be enforced when names (including legacy accounts) are edited.
   - File formats are verified before importing Secret key files. Users can upload `.pem` or `.cer` formats. `.cer` is being supported as some macOS versions convert the key files (from `.pem` to `.cer`) from the Signer during the download process.
   - When a site requests to connect, the URL will now be displayed within the confirmation prompt.
+  - New user of the Signer do not have to go through the reset vault workflow but are presented with new vault create password flow as an enhancement.
   
 ## The Event Bus :bus:
 *To provide context*: Currently, client sites are required to poll the Signer's state to update their site dynamically.  
