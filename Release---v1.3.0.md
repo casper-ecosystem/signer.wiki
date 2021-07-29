@@ -40,19 +40,12 @@ For example, here is a full list of the available events and how to listen for t
     };
 ```
 
-## Extended Support for Stored Contract Deploys :bookmark_tabs:
-
-<div style="display: flex">
-  <div style="width: 50%">
-    There is now the functionality to display the runtime arguments and entry point for stored contract calls.
-    </br>
-    </br>
-    This support doesn't yet cover more complex types like <code>tuple</code> or <code>list</code>. These will be displayed but not in a human-readable manner - e.g. <code>[Object,...,Object]</code>
-  </div>
-  <div>
-    <img alt="Deploy Args" src="https://user-images.githubusercontent.com/69711689/127486794-9345081d-32eb-45c7-953e-5231015c7b3e.png" />
-  </div>
-</div>
+## Extended Support for Stored Contract Deploys :bookmark_tabs:  
+  
+There is now the functionality to display the runtime arguments and entry point for stored contract calls.  
+  
+This support doesn't yet cover more complex types like <code>tuple</code> or <code>list</code>. These will be displayed but not in a human-readable manner - e.g. <code>[Object,...,Object]</code>
+<img alt="Deploy Args" src="https://user-images.githubusercontent.com/69711689/127486794-9345081d-32eb-45c7-953e-5231015c7b3e.png" />
 
 ### Minor Changes :mag:
 - The connection toggle will only be enabled for integrated sites i.e., those included in the `manifest.json`. Any non-integrated sites (saved from prior versions) will be removed from the 'Connected Sites' list.
