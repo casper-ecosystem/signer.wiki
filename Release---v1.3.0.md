@@ -1,6 +1,6 @@
 # Signer v1.3.0
 
-There were two primary focuses for this release:
+There were three primary focuses for this release:
 ## Security Enhancements :lock:
   - Strong password enforcement - based on OWASP guidelines.
   - The Signer will now automatically lock after an idle timeout (currently 60s).
