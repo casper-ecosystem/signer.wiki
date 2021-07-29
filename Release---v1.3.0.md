@@ -11,7 +11,6 @@ There were three primary focuses for this release:
   - Account names will be restricted to A-Z, a-z, 0-9, and _ (incl. accented characters). Pre-existing names that don't abide by the constraints won't be changed. Constraints will be enforced when names (including legacy accounts) are edited.
   - File formats are verified before importing Secret key files. Users can upload `.pem` or `.cer` formats. `.cer` is being supported as some macOS versions convert the key files (from `.pem` to `.cer`) from the Signer during the download process.
   - When a site requests to connect, the URL will now be displayed within the confirmation prompt.
-  - New user of the Signer do not have to go through the reset vault workflow but are presented with new vault create password flow as an enhancement.
   
 ## The Event Bus :bus:
 *To provide context*: Currently, client sites are required to poll the Signer's state to update their site dynamically.  
@@ -50,7 +49,8 @@ This support doesn't yet cover more complex types like `tuple` or `list`. These 
 <img alt="Deploy Args" src="https://user-images.githubusercontent.com/69711689/127486794-9345081d-32eb-45c7-953e-5231015c7b3e.png" />
 <p>  
 
-### Minor Changes :mag:
+### Minor Changes :mag: and Bug Fixes :ant:
+- Fixes a bug where on initial install the user would be presented with the Unlock screen as if there was an existing vault. Users now get the Create Vault page as expected.
 - The connection toggle will only be enabled for integrated sites i.e., those included in the `manifest.json`. Any non-integrated sites (saved from prior versions) will be removed from the 'Connected Sites' list.
 - Fixes a bug where viewing account details would set it as the Active Account.
 - Payment is now displayed properly in the Deploy Data screen.
