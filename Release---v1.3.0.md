@@ -50,7 +50,7 @@ This support doesn't yet cover more complex types like `tuple` or `list`. These 
 <p>  
 
 ### Integration with CasperHolders.io :tada:
-CasperHolders provides a user-friendly interface to interact with the Casper network - developed by a community member; [@KillianH](https://github.com/KillianH). His site has now been approved for use with the Signer - congrats Killian, we're excited to see your project thrive!  
+[CasperHolders](https://www.casperholders.io/) provides a user-friendly interface to interact with the Casper network - developed by a community member; [@KillianH](https://github.com/KillianH). His site has now been approved for use with the Signer - congrats Killian, we're excited to see your project thrive!  
 
 ### Minor Changes :mag:
 - The connection toggle will only be enabled for integrated sites i.e., those included in the `manifest.json`. Any non-integrated sites (saved from prior versions) will be removed from the 'Connected Sites' list.
