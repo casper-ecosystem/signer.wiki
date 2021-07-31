@@ -19,6 +19,8 @@ Finally click on **Create** to submit the form and create the account.
 
 # Managing your accounts
 
+### [Troubleshooting & Workarounds](https://github.com/casper-ecosystem/signer/wiki/Troubleshooting-&-Workarounds)
+
 ### Browser Support
 <a href="https://www.google.com/intl/en_uk/chrome/">
 <img alt="Chrome" src="https://user-images.githubusercontent.com/69711689/127347045-e852c88b-10f1-40bb-9396-c0f877e1a90e.png" height="50"/>
