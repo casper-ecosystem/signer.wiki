@@ -10,7 +10,7 @@ A .pem file has a header, body and a footer. The header and footer mirror each o
 
 ### Identify Type of Key
 The two algorithms used by the Signer to generate keys are `ed25519` and `secp256k1`. If you can't remember which you chose then here's one way to tell:
-- `secp256k1` ends in `=` whereas `ed25519` ends in `==`.
+- `secp256k1` tends to end in `=` whereas `ed25519` ends in `==`.
 
 ### Fill in the Template File
 Now that you have your `base64` key and you know which algorithm was used you can complete the template files.  
