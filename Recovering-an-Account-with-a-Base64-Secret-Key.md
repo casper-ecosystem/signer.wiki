@@ -1,5 +1,3 @@
-# This guide is under development - please reach out to us on Discord for an updated solution (@george-cl).
-
 ## Issue
 
 This guide is intended to help those who have copied/saved the raw `base64` secret key - rather than download the `.pem` files - from the Signer convert them to `.pem` files.
