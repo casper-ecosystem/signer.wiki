@@ -36,3 +36,6 @@ You can now paste the address into your browser to use the app. **I recommend di
 - Click on 'Convert to .PEM file'.
 - Save the .PEM somewhere secure - optimally an encrypted drive not connected to the internet.
 - You can then upload the .PEM file into the Signer.
+
+### Feedback
+If you're having any issues using this guide then please get in touch on Discord.
