@@ -9,8 +9,9 @@ It should be noted that the Signer will open the file explorer but it's up to yo
 In the last release (1.4.1) we had three new integrations, most as a result of the recent hackathon:
 - [Casperdash](https://casperdash.io/)
 - [Picaswap](https://picaswap.io/wcspr)
-- [Casper-QR](https://casper-qr.vercel.app/)
-It's great to see community builders enriching the Casper ecosystem!:seedling:
+- [Casper-QR](https://casper-qr.vercel.app/)  
+
+It's great to see community builders growing the Casper ecosystem!:seedling:
 
 ### Minor Changes :mag:
 - You will find it much more convenient to navigate the Signer with the enhancement to our forms now allowing submission with the Enter / Return ↵ key.
@@ -22,6 +23,8 @@ It's great to see community builders enriching the Casper ecosystem!:seedling:
 | :------- | :------: |
 | Idle timeout now properly tracks configured setting for all scenarios. | [#152](https://github.com/casper-ecosystem/signer/issues/152) / [#143](https://github.com/casper-ecosystem/signer/issues/143) |  
 | The Signer will now emit a state data event on initial page load. Details in [PR 145](https://github.com/casper-ecosystem/signer/pull/145). | [#121](https://github.com/casper-ecosystem/signer/issues/121) |
+| Forms/inputs can be submitted with the Enter/Return key | [#116](https://github.com/casper-ecosystem/signer/issues/116) |
+| Improved method for parsing of key files. Thanks to @sisco0 for this! | [#153](https://github.com/casper-ecosystem/signer/issues/153) |
 
 ### Known Issues :red_circle:
 
@@ -30,9 +33,9 @@ We are continuously looking to improve and community feedback in the form of **B
 
 | Description | GitHub Issue |
 | :------- | :------: |
-| The Connect to Site prompt may show an incorrect URL if multiple tabs are open. | [#157](https://github.com/casper-ecosystem/signer/issues/157)
+| The Connect to Site prompt may show an incorrect URL if multiple tabs are open. | [#157](https://github.com/casper-ecosystem/signer/issues/157) |
+| Some users have reported unresponsive UI on the login screen. It seems to primarily affect macOS users. | [#133](https://github.com/casper-ecosystem/signer/issues/133) |
 | The Signer goes blank (instead of showing the Unlock screen) after the idle-timeout from some pages. | [#112](https://github.com/casper-ecosystem/signer/issues/112) |
-| Longer account names overlap the icons on the Account Management page. | [#88](https://github.com/casper-ecosystem/signer/issues/88)|
 | The same `ed25519` key can be uploaded twice. | [#79](https://github.com/casper-ecosystem/signer/issues/79) |
 | In some instances, multiple Signer windows will be open i.e. if you click Import twice. | [#76](https://github.com/casper-ecosystem/signer/issues/76) |
 | The Signer errors when trying to sign deploys on cspr.live whilst the Keplr extension is installed and active. | [#132](https://github.com/casper-ecosystem/signer/issues/132) |
