@@ -42,3 +42,6 @@ We are continuously looking to improve and community feedback in the form of **B
 | The same `ed25519` key can be uploaded twice. | [#79](https://github.com/casper-ecosystem/signer/issues/79) |
 | In some instances, multiple Signer windows will be open i.e. if you click Import twice. | [#76](https://github.com/casper-ecosystem/signer/issues/76) |
 | The Signer errors when trying to sign deploys on cspr.live whilst the Keplr extension is installed and active. | [#132](https://github.com/casper-ecosystem/signer/issues/132) |
+
+## Asset
+[Signer Package v1.4.3](https://github.com/casper-ecosystem/signer/files/7539453/casperlabs_signer-1.4.3.zip)
