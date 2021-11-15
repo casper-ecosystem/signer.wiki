@@ -12,6 +12,7 @@ Recently we've had a few new integrations, most as a result of the recent hackat
 - [Casper-QR](https://casper-qr.vercel.app/)
 - [Metacask](https://metacask.com/)
 - [Friendly Market](https://www.friendly.market/)
+- [Newland Finance](https://newland.finance/) 
 
 It's great to see community builders growing the Casper ecosystem!:seedling:
 
@@ -36,7 +37,7 @@ We are continuously looking to improve and community feedback in the form of **B
 | Description | GitHub Issue |
 | :------- | :------: |
 | The Connect to Site prompt may show an incorrect URL if multiple tabs are open. | [#157](https://github.com/casper-ecosystem/signer/issues/157) |
-| Some users have reported unresponsive UI on the login screen. It seems to primarily affect macOS users. | [#133](https://github.com/casper-ecosystem/signer/issues/133) |
+| Some users have reported unresponsive UI on the login screen. It seems to primarily affect macOS users. _Please try disabling Hardware Acceleration in your browser's System settings e.g._ `brave://settings/system` | [#133](https://github.com/casper-ecosystem/signer/issues/133) |
 | The Signer goes blank (instead of showing the Unlock screen) after the idle-timeout from some pages. | [#112](https://github.com/casper-ecosystem/signer/issues/112) |
 | The same `ed25519` key can be uploaded twice. | [#79](https://github.com/casper-ecosystem/signer/issues/79) |
 | In some instances, multiple Signer windows will be open i.e. if you click Import twice. | [#76](https://github.com/casper-ecosystem/signer/issues/76) |
