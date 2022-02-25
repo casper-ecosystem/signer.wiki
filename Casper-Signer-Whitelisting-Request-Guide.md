@@ -4,7 +4,7 @@ This is a how-to article that will guide users to raise a Casper Signer Whitelis
 
 How to raise a request and the approval process:
 
-1.  Enter whitelisting request via issue template available in the link [here](https://casper-association.atlassian.net/wiki/spaces/~953086385/pages/179404823/Casper+Signer+Whitelisting+Request+Guide# "#")
+1.  Enter whitelisting request via issue template available in the link [here](https://github.com/casper-ecosystem/signer/issues/new?assignees=devendran-m&labels=Integration&template=whitelisting_request.yml&title=%5BIntegration%5D%3A+Name+of+Your+Project)
     
     1.  Recommendations when submitting a request
         
@@ -26,17 +26,21 @@ How to raise a request and the approval process:
                 
 2.  Subject Matter Experts from MAKE Services and CasperLabs complete a code review
     
-3.  Casper Association will do a KYC**+**
+3.  Casper Association will do a KYC _+_
     
 4.  Upon positive KYC outcome, the request will be forwarded to Casper Association’s authorized approver’s approval
     
 5.  Approved requests will be lined up for whitelisting
     
-6.  The URL(s) will be added to the manifest and released at the next scheduled version**++**.
+6.  The URL(s) will be added to the manifest and released at the next scheduled version _++_.
     
 7.  After a successful scheduled version update, the requester URL/Domain will be whitelisted
     
 
-**+** If the requester are not already known to Casper Association via an existing enterprise partnership / if they are KYC'd by the DevxDAO for a grant
 
-**++** Overall time to complete the process from request through to whitelisting may take up to 1 month, if the requests are placed right after a release
+***
+
+
+_+_ If the requester are not already known to Casper Association via an existing enterprise partnership / if they are KYC'd by the DevxDAO for a grant
+
+_++_ Overall time to complete the process from request through to whitelisting may take up to 1 month, if the requests are placed right after a release
