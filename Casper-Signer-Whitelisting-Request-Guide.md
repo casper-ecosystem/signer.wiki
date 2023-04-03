@@ -1,5 +1,11 @@
 This is a how-to article that will guide users to raise a Casper Signer Whitelisting request to whitelist their URL/Domain. The article will also explain the process involved in the background to fulfil the request.
 
+**Important Note:**  
+Casper Signer will soon be replaced by [Casper Wallet](https://www.casperwallet.io/)
+- If you are an existing Signer user looking to change/update, we recommend that you migrate to Casper Wallet when it is launched. 
+- If you are building a new DApp or Application, we recommend that you directly integrate it with Casper Wallet.
+- For more details, please refer to the [Casper Wallet User Guide](https://www.casperwallet.io/user-guide). 
+
 ## ![:blue_book:](https://pf-emoji-service--cdn.us-east-1.prod.public.atl-paas.net/standard/a51a7674-8d5d-4495-a2d2-a67c090f5c3b/32x32/1f4d8.png) Instructions
 
 How to raise a request and the approval process:
